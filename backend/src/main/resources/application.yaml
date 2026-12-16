@@ -1,3 +1,16 @@
 spring:
   application:
     name: manutencoes
+
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5434/lode}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD}
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 8081

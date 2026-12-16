@@ -1,0 +1,15 @@
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Backend
+target/
+
+# Frontend
+node_modules/
+dist/
+
+# Editores
+.vscode/
+.idea/
