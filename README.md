@@ -17,7 +17,7 @@ A aplicação permite cadastrar equipamentos, acompanhar seu estado e registrar 
 - **Backend:** Java 17, Spring Boot, Spring Data JPA, Hibernate e Maven.
 - **Frontend:** Vue 3, JavaScript, Vite, CSS e Fetch API.
 - **Banco de dados:** PostgreSQL 17.
-- **Testes:** JUnit 5 e Mockito.
+- **Testes:** JUnit Jupiter 6.1.3 e Mockito.
 - **Infraestrutura:** Docker, Docker Compose e Nginx.
 - **Versionamento:** Git e GitHub.
 
